@@ -1,5 +1,10 @@
 # Cordova Plugin TikTok SDK
 
+A Cordova plugin that lets your app log users in with TikTok, using the native TikTok SDK on iOS and Android.
+
+- For Cordova apps that want "Log in with TikTok" through the installed TikTok app.
+- Login returns an auth code and the permissions the user granted.
+
 ## Table of Contents
 
 1. [Installation](#installation)
@@ -12,10 +17,10 @@
 
 **Important:** Ensure that you have your `Client key` from your [TikTok Dev Console](https://developers.tiktok.com/apps/).
 
-To install the Cordova plugin for TikTok SDK, execute the following command:
+The plugin is not on npm, so install it from GitHub:
 
 ```bash
-cordova plugin add cordova-plugin-tiktok-sdk --variable TIKTOK_CLIENT_KEY="xxxx"
+cordova plugin add https://github.com/alialfredji/cordova-plugin-tiktok-sdk.git --variable TIKTOK_CLIENT_KEY="xxxx"
 ```
 
 ## Usage
@@ -108,5 +113,3 @@ cordova.plugins.TikTokSDKPlugin.login(
     }
 );
 ```
-
-Ensure to follow the best practices while handling errors to provide a seamless user experience.
